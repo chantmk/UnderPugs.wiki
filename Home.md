@@ -3,8 +3,6 @@
 ## Gameplay
 [![Gameplay video](http://img.youtube.com/vi/Im52J3F1e-4/0.jpg)](http://www.youtube.com/watch?v=Im52J3F1e-4 "Underpugs")
 
-## Index
-
 ## Members
 * [Jinwara Janejaneprasert](https://github.com/ajinn "Jin")
 * [Thanapat Saguansab](https://github.com/Owenthanapat "Owen")

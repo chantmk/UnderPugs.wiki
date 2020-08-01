@@ -1,1 +1,10 @@
-test sidebar
+# Index
+* [Home](../Home.md)
+* [Game state](../GameState.md)
+    * [Start](../GameState.md)
+    * [Map](../GameState.md)
+    * [Attack](../GameState.md)
+    * [Defense](../GameState.md)
+    * [Title](../GameState.md)
+* [Reference](../Reference.md)
+* [Future improvement](../FutureImprovement.md)
