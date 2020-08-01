@@ -6,5 +6,6 @@
     * [Attack](GameState)
     * [Defense](GameState)
     * [Title](GameState)
-* [Reference](Reference)
 * [Future improvement](FutureImprovement)
+* [Reference](Reference)
+* [License](LICENSE)
